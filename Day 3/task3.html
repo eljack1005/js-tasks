@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Text</title>
+</head>
+<body>
+
+<p>
+<input type="button"
+       onclick="addText()"
+       value="Click on me to add text">
+</p>
+
+<p id="demo">New text will appear below here</p>
+
+<p id="demo2">Some further text in the page</p>
+
+<script>
+function addText() {
+
+    let text1 = prompt("Enter any text");
+
+    let p = document.createElement("p");
+    p.innerHTML = text1;
+
+    document.getElementById("demo").after(p);
+
+    let text2 = prompt("Enter Header Text");
+
+    let h1 = document.createElement("h1");
+    h1.innerHTML = text2;
+
+    document.getElementById("demo2").after(h1);
+}
+</script>
+
+</body>
+</html>

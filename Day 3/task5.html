@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic List</title>
+</head>
+<body>
+
+<button onclick="createList()">Create List</button>
+
+<ul id="myList"></ul>
+
+<script>
+function createList() {
+
+    let ul = document.getElementById("myList");
+
+    while(true) {
+
+        let text = prompt(
+            "Enter item (c to stop)"
+        );
+
+        if(text.toLowerCase() === "c")
+            break;
+
+        let li = document.createElement("li");
+        li.innerHTML = text;
+
+        ul.appendChild(li);
+    }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Date Assignment</title>
+</head>
+<body>
+
+<button onclick="showNow()">NOW</button>
+<button onclick="showYesterday()">Yesterday</button>
+<button onclick="showTenYearsAgo()">10 Years Ago</button>
+<button onclick="showNextWeek()">Next Week</button>
+
+<script>
+function showNow() {
+    alert(new Date());
+}
+
+function showYesterday() {
+    let d = new Date();
+    d.setDate(d.getDate() - 1);
+    alert(d);
+}
+
+function showTenYearsAgo() {
+    let d = new Date();
+    d.setFullYear(d.getFullYear() - 10);
+    alert(d);
+}
+
+function showNextWeek() {
+    let d = new Date();
+    d.setDate(d.getDate() + 7);
+    alert(d);
+}
+</script>
+
+</body>
+</html>

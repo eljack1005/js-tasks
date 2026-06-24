@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>String Comparison</title>
+</head>
+<body>
+
+<form>
+    First String:
+    <input type="text" id="str1"><br><br>
+
+    Second String:
+    <input type="text" id="str2"><br><br>
+
+    <input type="button" value="Compare" onclick="compareStrings()">
+    <br><br>
+
+    <textarea id="result" rows="4" cols="40"></textarea>
+</form>
+
+<script>
+function compareStrings() {
+
+    let s1 = document.getElementById("str1").value.length;
+    let s2 = document.getElementById("str2").value.length;
+
+    let result = "";
+
+    if (s1 > s2)
+        result = "First string is greater than second string";
+    else if (s1 < s2)
+        result = "First string is less than second string";
+    else
+        result = "Both strings are equal";
+
+    document.getElementById("result").value = result;
+}
+</script>
+
+</body>
+</html>

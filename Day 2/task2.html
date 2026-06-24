@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Assignment 2</title>
+</head>
+<body>
+
+<button onclick="showFruits()">show Array</button>
+
+<button id="Modify" onclick="modifyArray()">Modify Array</button>
+
+<p id="result"></p>
+
+<script>
+
+let fruits = ["Banana", "Orange", "Apple", "Mango"];
+
+function modifyArray() {
+
+    fruits.splice(2, 1, "Lemon", "Kiwi");
+
+    document.getElementById("result").innerHTML = fruits.join(", ");
+
+const button = document.getElementById("Modify");
+
+button.remove();
+
+}
+
+function showFruits() {
+    document.getElementById("result").innerHTML =
+        fruits.join(",");
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+</head>
+<body>
+
+<script>
+
+function calculate(exp) {
+
+    let operator;
+
+    if (exp.includes("+"))
+        operator = "+";
+    else if (exp.includes("-"))
+        operator = "-";
+    else if (exp.includes("*"))
+        operator = "*";
+    else if (exp.includes("/"))
+        operator = "/";
+
+    let parts = exp.split(operator);
+
+    let num1 = Number(parts[0]);
+    let num2 = Number(parts[1]);
+
+    switch(operator) {
+        case "+":
+            return num1 + num2;
+
+        case "-":
+            return num1 - num2;
+
+        case "*":
+            return num1 * num2;
+
+        case "/":
+            return num1 / num2;
+    }
+}
+
+let expression = prompt(
+    "Enter operation (Example: 10*5)"
+);
+
+alert("Result = " + calculate(expression));
+
+</script>
+
+</body>
+</html>

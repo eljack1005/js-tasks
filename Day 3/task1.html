@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+</head>
+<body>
+
+<input type="number" id="num1">
+<br>
+<input type="number" id="num2">
+<br>
+<button onclick="calculate('+')">+</button>
+<button onclick="calculate('-')">-</button>
+<button onclick="calculate('*')">*</button>
+<button onclick="calculate('/')">/</button>
+
+<h2 id="result"></h2>
+
+<script>
+function calculate(op) {
+
+    let n1 = Number(document.getElementById("num1").value);
+    let n2 = Number(document.getElementById("num2").value);
+
+    let result;
+
+    switch(op) {
+        case '+':
+            result = n1 + n2;
+            break;
+        case '-':
+            result = n1 - n2;
+            break;
+        case '*':
+            result = n1 * n2;
+            break;
+        case '/':
+            result = n1 / n2;
+            break;
+    }
+
+    document.getElementById("result").innerHTML =
+        "Result = " + result;
+}
+</script>
+
+</body>
+</html>
